@@ -1,0 +1,23 @@
+ATIVIDADE 4 - FILTRO DE PARTICULAS
+
+1. Copie TODOS os arquivos desta pasta para a pasta do simulador do professor
+   (onde esta o icex_4.pgm). Se perguntar, aceite substituir os existentes.
+2. No MATLAB, va ate essa pasta.
+3. Abra e execute: particle_filter_atividade4.m
+   (configuracao no topo: resampler, Np, seed, make_video, show_plots)
+
+Arquivos:
+  particle_filter_atividade4.m  script principal (execute este)
+  motionModel.m                 sample_motion_model (preenchido)
+  measurementModel.m            modelo de medida + rejection sampling
+  measurement_pdf.m             densidade p(z|x,m) (mistura)
+  rejection_sampling.m          amostragem por rejeicao
+  low_variance_sampler.m        reamostragem low variance
+  systematic_resampling.m       reamostragem sistematica
+  pose_estimates.m              pose por maxima prob., media e mediana
+  binarize_map.m                binariza o mapa (Otsu), sem Image Processing Toolbox
+  show_map.m                    mostra o mapa, substitui imshow
+  generateParticles.m           original do professor (sem alteracao)
+  particle_filter.m             original do professor (sem alteracao)
+
+Falta apenas o icex_4.pgm, que ja esta na pasta do professor.
